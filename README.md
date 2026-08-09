@@ -53,6 +53,20 @@ python agent.py
 
 ```
 
+```bash
+adk web .
+
+```
+
+
+```bash
+mcp dev mcp_server.py
+
+```
+
+
+
+
 ## Security Note
 
 This project uses environment variables to manage sensitive API keys and database credentials. **Never commit `.env` files or hardcode credentials directly into your source code.**
