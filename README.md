@@ -1,4 +1,4 @@
-readme_content = """# ProjectResearchServer
+# ProjectResearchServer
 
 A multi-agent orchestrator framework built with the Google Agent Development Kit (ADK) that automates research tasks and technical writing by integrating with relational databases.
 
